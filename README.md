@@ -22,9 +22,10 @@
 
 I build web applications, automations and AI-powered tools.
 
-- 💼 Currently providing software development services to **Oryia**
 - 🎓 Systems Development at **SENAI**
 - 🎓 Systems Analysis and Development at **UCS** (currently on leave)
+- 🔎 Interested in AI evaluation, quality assurance and automation
+- 🗣️ Native Brazilian Portuguese · studied English for four years
 - 🛠️ Previously IT support in an industrial company: SQL Server, Power BI, ERP user management and an internal meeting room scheduling app
 
 ## 🚀 Featured project
