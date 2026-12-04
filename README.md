@@ -4,7 +4,7 @@
 
 ### Software Developer · AI & Automation · Software Testing
 
-📍 Brazil &nbsp;•&nbsp; 🌎 Open to remote opportunities
+📍 Brazil
 
 ![Languages](languages.svg)
 
@@ -20,11 +20,12 @@
 
 ## 👨‍💻 About me
 
-I build web applications, automations and AI-powered tools. My background includes IT support in an industrial company, where I worked with SQL Server, Power BI, ERP user management and an internal meeting room scheduling app.
+I build web applications, automations and AI-powered tools.
 
-- 🎓 Studying Systems Development at SENAI
-- 🔎 Interested in AI evaluation, quality assurance and automation
-- 🗣️ Native Brazilian Portuguese · studied English for four years
+- 💼 Currently providing software development services to **Oryia**
+- 🎓 Systems Development at **SENAI**
+- 🎓 Systems Analysis and Development at **UCS** (currently on leave)
+- 🛠️ Previously IT support in an industrial company: SQL Server, Power BI, ERP user management and an internal meeting room scheduling app
 
 ## 🚀 Featured project
 
@@ -40,4 +41,4 @@ An academic ticket sales system built with **Python and Flask**: movie and play 
 
 ---
 
-🇧🇷 Desenvolvedor de software no Brasil, com foco em inteligência artificial, automação e testes. Aberto a oportunidades remotas.
+🇧🇷 Desenvolvedor de software no Brasil, com foco em inteligência artificial, automação e testes.
